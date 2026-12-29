@@ -1,0 +1,18 @@
+# 仅跟踪明确允许的发布文件
+*
+!.gitignore
+!README.md
+!NOTICE.md
+!LICENSE-DSA.txt
+!RULES.md
+!RESEARCH.md
+!results.json
+!paper.js
+!paper.css
+!preview.py
+!preview.png
+!example.csv
+!trend.yaml
+!research.py
+!requirements.txt
+!test_lab.py

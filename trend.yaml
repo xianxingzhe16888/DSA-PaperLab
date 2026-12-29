@@ -1,0 +1,26 @@
+meta:
+  id: lab_trend_us
+  name: 美股双均线确认
+  version: 1
+  market: us
+  category: trend
+description: 收盘确认趋势，次日开盘进入。止损百分之五，目标两倍风险，最长十天。
+universe:
+  market: [us]
+entry:
+  logic: and
+  conditions:
+    - indicator: ma5_above_ma10
+      op: "=="
+      value: true
+    - indicator: close_above_ma20
+      op: "=="
+      value: true
+exit:
+  stop_loss:
+    type: pct
+    value: 0.05
+  take_profit:
+    type: rr
+    value: 2.0
+  max_holding_days: 10
